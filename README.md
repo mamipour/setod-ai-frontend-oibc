@@ -4,7 +4,7 @@
 
 <h1 align="center">Setod — Dashboard</h1>
 
-Next.js dashboard for [Setod](https://setod.com): an AI agent platform for small-business back-office work. This is the UI. The API, worker, and database live in [`setod-ai-backend`](https://github.com/mamipour/setod-ai-backend).
+Next.js dashboard for [Setod](https://setod.com): an AI agent platform for small-business back-office work. This is the UI. The API, worker, and database live in [`setod-ai-backend-oibc`](https://github.com/mamipour/setod-ai-backend-oibc).
 
 Sign-in is Google OAuth through the API. The dashboard never holds model keys or account passwords itself — those stay encrypted on the backend.
 
@@ -20,7 +20,7 @@ Sign-in is Google OAuth through the API. The dashboard never holds model keys or
 ## Requirements
 
 - Node.js 20+
-- The [Platform API](https://github.com/mamipour/setod-ai-backend) running (and its worker, if you want scheduled agents to fire)
+- The [Platform API](https://github.com/mamipour/setod-ai-backend-oibc) running (and its worker, if you want scheduled agents to fire)
 
 ## Setup
 
@@ -65,5 +65,5 @@ Next.js 16 (App Router), React 19, Tailwind 4. Pages under `src/app/(dashboard)/
 
 ## Related
 
-- API and worker: [setod-ai-backend](https://github.com/mamipour/setod-ai-backend)
+- API and worker: [setod-ai-backend-oibc](https://github.com/mamipour/setod-ai-backend-oibc)
 - Product: [setod.com](https://setod.com)
